@@ -1,0 +1,54 @@
+# ============================================================================
+# Resume-Roast: Adversarial NLP for Sarcastic Professional Auditing
+# ============================================================================
+# Core Framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+python-multipart==0.0.9
+
+# PDF Parsing
+PyMuPDF==1.24.0
+
+# LangChain
+langchain==0.2.16
+langchain-community==0.2.16
+langchain-huggingface==0.0.3
+
+# Groq API (LLM inference)
+groq==0.9.0
+python-dotenv==1.0.1
+
+# Embeddings & Vector Store
+sentence-transformers==3.0.1
+faiss-cpu==1.8.0
+torch>=2.1.0
+
+# NLP / NER
+spacy>=3.8.0
+
+# Clustering (cringe detector)
+scikit-learn>=1.3.0
+
+# Re-ranker
+# (cross-encoder is part of sentence-transformers)
+
+# Frontend
+gradio==4.44.0
+
+# PDF Generation (for sample resumes)
+reportlab==4.2.0
+
+# LoRA Fine-Tuning (optional -- for Colab/GPU environments)
+# Uncomment these for Phase 4:
+# transformers==4.44.0
+# peft==0.12.0
+# bitsandbytes==0.43.3
+# unsloth @ git+https://github.com/unslothai/unsloth.git
+# trl==0.10.1
+
+# Testing
+pytest==8.3.0
+pytest-asyncio==0.23.0
+
+# Logging
+httpx==0.27.0
